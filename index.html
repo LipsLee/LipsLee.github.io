@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李国庆 - 自动化专业教师 | 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">李国庆</a>
+            <ul class="nav-menu">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#experience">实习</a></li>
+                <li><a href="#teaching">教学</a></li>
+                <li><a href="#entrepreneurship">创业</a></li>
+                <li><a href="#awards">荣誉</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 首页 Hero -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">你好，我是</p>
+            <h1>李国庆</h1>
+            <p class="hero-title">自动化专业教师 · 职业教育教师</p>
+            <p class="hero-school">合肥大学 · 自动化专业（本科）· 2026 届</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">联系我</a>
+                <a href="#projects" class="btn btn-outline">查看项目</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-gear"></div>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">&#9881;</div>
+                    <h3>自动化专业背景</h3>
+                    <p>合肥大学自动化专业本科，GPA 3.28，专业排名前 7%。主修 PLC 控制技术、自动控制原理、单片机、电机拖动、MATLAB/Simulink、C 语言等核心课程，具备扎实的理工科理论基础。</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">&#127919;</div>
+                    <h3>求职方向</h3>
+                    <p>期望从事自动化专业教师、职业教育教师或理工科教学岗位，致力于将工业自动化实践经验融入教学，培养高素质技术技能人才。</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">&#128218;</div>
+                    <h3>教学与实践</h3>
+                    <p>拥有笃行教育高中辅导及大学期间个人家教经历，积累丰富的因材施教经验。同时具备新代科技应用工程师及苏州昭元亿电气调试实习背景，理论与实践并重。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心技能 -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">核心技能</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>PLC 与自动化</h3>
+                    <ul>
+                        <li>Siemens S7-1200/S7-1500 PLC 编程</li>
+                        <li>梯形图逻辑、自锁互锁、顺序控制</li>
+                        <li>PID 控制基础</li>
+                        <li>现场调试与故障排查</li>
+                        <li>CNC 系统框架与 EHMI 操作</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>开发工具</h3>
+                    <ul>
+                        <li>TIA Portal</li>
+                        <li>MATLAB / Simulink</li>
+                        <li>Keil</li>
+                        <li>STM32CubeMX</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>嵌入式与通信</h3>
+                    <ul>
+                        <li>STM32 开发流程</li>
+                        <li>UART 串口通信</li>
+                        <li>Modbus RTU</li>
+                        <li>Profinet</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>辅助技能</h3>
+                    <ul>
+                        <li>变频器、伺服及 HMI 联调</li>
+                        <li>ChatGPT / AI 工具应用</li>
+                        <li>C 语言编程</li>
+                        <li>数字化方案展示</li>
+                        <li>技术文档编写与培训</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">项目经历</h2>
+            <div class="projects-list">
+                <div class="project-card">
+                    <div class="project-badge">国家二等奖</div>
+                    <h3>多旋翼无人机智能姿态控制系统</h3>
+                    <p class="project-meta">西门子杯中国智能制造挑战赛 · <strong>队长</strong></p>
+                    <ul>
+                        <li>基于 MATLAB/Simulink 搭建多旋翼无人机六自由度动力学模型</li>
+                        <li>基于 PID 算法实现 Roll、Pitch、Yaw 三轴姿态稳定控制</li>
+                        <li>参与 PID 参数整定与飞行路径逻辑优化，提升系统稳定性</li>
+                        <li>使用 Scope 模块监测系统输出并进行动态参数调整</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-badge">国家三等奖</div>
+                    <h3>PLC 智能仓储分拣系统</h3>
+                    <p class="project-meta">西门子杯中国智能制造挑战赛 · <strong>队员</strong></p>
+                    <ul>
+                        <li>基于 S7-1200 PLC 实现物料检测、输送与自动分拣功能</li>
+                        <li>完成 I/O 点位分配、梯形图逻辑编写及 HMI 界面设计</li>
+                        <li>联动光电传感器、变频器及气缸，实现设备自动化运行</li>
+                        <li>实现气缸互锁、故障报警及输送带启停控制逻辑</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-badge">省级金奖</div>
+                    <h3>基于 STM32 的物联网空气检测系统</h3>
+                    <p class="project-meta">大学生创新创业项目 · <strong>队长</strong></p>
+                    <ul>
+                        <li>基于 STM32 搭建环境检测系统，完成传感器数据采集</li>
+                        <li>使用 C 语言完成 UART 串口通信及基础驱动开发</li>
+                        <li>对接物联网平台，实现检测数据实时上传与可视化展示</li>
+                        <li>参与系统联调与异常数据排查，提升系统运行稳定性</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <div class="project-badge">全国一等奖</div>
+                    <h3>蓝桥杯全国软件和信息技术大赛</h3>
+                    <p class="project-meta">数字创意与虚拟场景设计 · <strong>队员</strong></p>
+                    <ul>
+                        <li>参与数字内容创意与虚拟场景设计，完成视觉交互方案开发</li>
+                        <li>熟练使用 Midjourney、ChatGPT 等 AI 工具完成创意生成与图像优化</li>
+                        <li>基于 AI 绘图与数字建模工具完成场景构建及数字化展示</li>
+                        <li>积累 AI 工具协同、人机交互设计及工程化协作经验</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实习经历 -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">实习与工作经历</h2>
+            <div class="exp-list">
+                <div class="exp-card">
+                    <span class="exp-tag">工作</span>
+                    <h3>新代科技</h3>
+                    <p class="exp-role">应用工程师</p>
+                    <ul>
+                        <li>熟练掌握 CNC 系统框架、PLC 程序撰写、参数调试、控制器操作、EHMI 等理论知识</li>
+                        <li>参与工业自动化设备的方案设计与技术支持，涵盖运动控制器及伺服系统应用</li>
+                        <li>协助完成客户现场设备的程序编写、联机调试及运行参数优化</li>
+                        <li>参与技术文档编写与产品培训资料整理，向客户讲解设备操作与维护流程</li>
+                        <li>协调研发与客户需求，参与售前技术交流与售后问题排查</li>
+                    </ul>
+                </div>
+                <div class="exp-card">
+                    <span class="exp-tag">实习</span>
+                    <h3>苏州昭元亿机电设备有限公司</h3>
+                    <p class="exp-role">电气调试实习生</p>
+                    <ul>
+                        <li>参与汽车零部件装配产线现场调试与设备联调</li>
+                        <li>协助完成 S7-1500 PLC 点位校验与逻辑调试</li>
+                        <li>参与伺服参数调试、气缸动作测试及设备状态检查</li>
+                        <li>使用监控表观察 I/O 状态，协助排查现场信号异常问题</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育实践经历 -->
+    <section id="teaching" class="section">
+        <div class="container">
+            <h2 class="section-title">教育实践经历</h2>
+            <div class="exp-list">
+                <div class="exp-card exp-card--teaching">
+                    <span class="exp-tag exp-tag--teaching">教学</span>
+                    <h3>笃行教育</h3>
+                    <p class="exp-role">高中辅导老师（暑期）</p>
+                    <ul>
+                        <li>负责高中数学、英语、物理、化学四门学科的系统性辅导与答疑</li>
+                        <li>针对不同基础学生制定个性化教学方案，注重知识体系梳理与考点突破</li>
+                        <li>采用启发式教学法，引导学生自主思考，培养逻辑推理与问题分析能力</li>
+                        <li>辅导期间学生成绩显著提升，获得家长与学生一致好评</li>
+                    </ul>
+                </div>
+                <div class="exp-card exp-card--teaching">
+                    <span class="exp-tag exp-tag--teaching">教学</span>
+                    <h3>大学期间个人家教</h3>
+                    <p class="exp-role">个人家教</p>
+                    <ul>
+                        <li>辅导初中及小学阶段数学、英语、科学等核心科目</li>
+                        <li>根据学生学情特点设计教学计划，注重基础巩固与学习方法指导</li>
+                        <li>帮助学生建立学习信心，养成良好学习习惯，多名学生成绩稳步提升</li>
+                        <li>积累了丰富的因材施教经验，具备良好的沟通能力与耐心</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 创业经历 -->
+    <section id="entrepreneurship" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">创业经历</h2>
+            <div class="exp-list">
+                <div class="exp-card exp-card--biz">
+                    <span class="exp-tag exp-tag--biz">创业</span>
+                    <h3>拼多多电商平台运营</h3>
+                    <p class="exp-role">快餐桌椅类目 · 独立运营</p>
+                    <ul>
+                        <li>独立负责市场调研、选品定价及店铺整体运营策略制定</li>
+                        <li>优化商品详情页与搜索关键词，提升店铺曝光率与转化率</li>
+                        <li>统筹售前咨询与售后服务，建立高效客户沟通体系</li>
+                        <li>运营期间实现累计盈利 1.3 万元，积累电商运营与客户管理经验</li>
+                    </ul>
+                </div>
+                <div class="exp-card exp-card--biz">
+                    <span class="exp-tag exp-tag--biz">创业</span>
+                    <h3>化纤假发门店经营</h3>
+                    <p class="exp-role">个体创业</p>
+                    <ul>
+                        <li>搭建线上线下一体化销售体系，拓展多渠道获客路径</li>
+                        <li>负责门店日常运营管理、新媒体推广及客户关系维护</li>
+                        <li>通过短视频营销与社群运营提升品牌知名度与客户复购率</li>
+                        <li>实现门店月稳定盈利 2 万元，锻炼了商业思维与团队管理能力</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 荣誉奖项 -->
+    <section id="awards" class="section">
+        <div class="container">
+            <h2 class="section-title">荣誉奖项</h2>
+            <div class="awards-grid">
+                <div class="award-item award-featured">
+                    <img src="images/lanqiao-cup.jpg" alt="蓝桥杯安徽赛区一等奖证书" class="award-image">
+                    <h3>蓝桥杯全国软件和信息技术大赛</h3>
+                    <p>全国一等奖</p>
+                </div>
+                <div class="award-item award-featured">
+                    <img src="images/siemens-cup-2nd.png" alt="西门子杯国家二等奖证书" class="award-image">
+                    <h3>西门子杯中国智能制造挑战赛</h3>
+                    <p>国家二等奖</p>
+                </div>
+                <div class="award-item award-featured">
+                    <img src="images/siemens-cup-3rd.png" alt="西门子杯国家三等奖证书" class="award-image">
+                    <h3>西门子杯中国智能制造挑战赛</h3>
+                    <p>国家三等奖</p>
+                </div>
+                <div class="award-item">
+                    <span class="award-medal">&#127941;</span>
+                    <h3>大学生创新创业项目</h3>
+                    <p>省级金奖</p>
+                </div>
+                <div class="award-item">
+                    <span class="award-medal">&#127891;</span>
+                    <h3>专业特等奖学金、三等奖学金</h3>
+                    <p>学业荣誉</p>
+                </div>
+                <div class="award-item">
+                    <span class="award-medal">&#128221;</span>
+                    <h3>大学英语四级（CET-4）</h3>
+                    <p>语言能力</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="contact-intro">如果你对我的经历感兴趣，欢迎随时联系我</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span class="contact-icon">&#128222;</span>
+                    <span>17368894575</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">&#128231;</span>
+                    <span>2192156464@qq.com</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">&#127968;</span>
+                    <span>安徽 · 合肥</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>&copy; 2026 李国庆. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
